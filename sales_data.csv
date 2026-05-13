@@ -1,0 +1,151 @@
+Order_ID,Customer_Name,City,Product,Category,Quantity,Price_Per_Unit,Total_Sales,Payment_Method
+2001,Aarav Mehta,Mumbai,Laptop,Electronics,1,65000,65000,UPI
+2002,Siya Patel,Ahmedabad,Smartphone,Electronics,2,21000,42000,Credit Card
+2003,Vihaan Sharma,Delhi,Headphones,Accessories,3,2500,7500,Cash
+2004,Ananya Iyer,Bangalore,Tablet,Electronics,1,28000,28000,Debit Card
+2005,Arjun Nair,Pune,Keyboard,Accessories,2,1800,3600,UPI
+2006,Kavya Joshi,Hyderabad,Monitor,Electronics,1,14000,14000,Credit Card
+2007,Rohan Kulkarni,Nagpur,Mouse,Accessories,4,900,3600,Cash
+2008,Simran Kaur,Chandigarh,Printer,Electronics,1,11000,11000,Debit Card
+2009,Aditya Singh,Lucknow,Laptop,Electronics,1,72000,72000,UPI
+2010,Pooja Nair,Kochi,Smartwatch,Wearables,2,8000,16000,Credit Card
+2011,Vikram Rao,Chennai,Camera,Electronics,1,50000,50000,Cash
+2012,Anjali Deshmukh,Nashik,Speaker,Accessories,2,4500,9000,UPI
+2013,Arjun Kapoor,Delhi,AC,Home Appliances,1,42000,42000,Debit Card
+2014,Meera Shah,Mumbai,Refrigerator,Home Appliances,1,58000,58000,Credit Card
+2015,Sachin Yadav,Indore,Washing Machine,Home Appliances,1,34000,34000,UPI
+2016,Kavya Reddy,Hyderabad,Microwave,Home Appliances,2,9500,19000,Cash
+2017,Harsh Jain,Jaipur,Power Bank,Accessories,5,1500,7500,UPI
+2018,Ishita Roy,Kolkata,Smartphone,Electronics,1,24000,24000,Credit Card
+2019,Raj Malhotra,Noida,Laptop,Electronics,2,61000,122000,Debit Card
+2020,Deepak Kumar,Patna,Mouse Pad,Accessories,3,700,2100,Cash
+2021,Nidhi Agarwal,Kanpur,Tablet,Electronics,1,30000,30000,UPI
+2022,Varun Shetty,Mangalore,Router,Electronics,2,3500,7000,Credit Card
+2023,Tanvi Chavan,Pune,Earbuds,Accessories,4,3000,12000,Debit Card
+2024,Yash Thakur,Bhopal,TV,Electronics,1,52000,52000,UPI
+2025,Ritika Sen,Kolkata,Air Cooler,Home Appliances,2,13000,26000,Cash
+2026,Abhishek Mishra,Varanasi,Keyboard,Accessories,3,2000,6000,Credit Card
+2027,Shreya Pillai,Thane,Smartwatch,Wearables,1,11000,11000,UPI
+2028,Manish Gupta,Gurgaon,Laptop,Electronics,1,76000,76000,Debit Card
+2029,Diya Kapoor,Mumbai,Speaker,Accessories,2,5000,10000,Cash
+2030,Ritesh Pawar,Navi Mumbai,Monitor,Electronics,1,18000,18000,Credit Card
+2031,Neel Shah,Surat,Camera,Electronics,1,47000,47000,UPI
+2032,Riya Verma,Delhi,Smartphone,Electronics,2,23000,46000,Debit Card
+2033,Akash Jain,Jaipur,Router,Electronics,1,4000,4000,Cash
+2034,Priyanshi Rao,Chennai,TV,Electronics,1,56000,56000,Credit Card
+2035,Aman Khanna,Ludhiana,Mouse,Accessories,3,950,2850,UPI
+2036,Sanya Mehta,Mumbai,Air Purifier,Home Appliances,1,15000,15000,Debit Card
+2037,Karan Patel,Ahmedabad,Laptop,Electronics,1,69000,69000,Credit Card
+2038,Ritika Sharma,Noida,Tablet,Electronics,2,26000,52000,UPI
+2039,Dev Malhotra,Pune,Speaker,Accessories,2,4200,8400,Cash
+2040,Neha Verma,Delhi,Refrigerator,Home Appliances,1,62000,62000,Debit Card
+2041,Rahul Gupta,Kanpur,Microwave,Home Appliances,1,9800,9800,Credit Card
+2042,Ananya Singh,Mumbai,Smartwatch,Wearables,2,8500,17000,UPI
+2043,Vivek Kumar,Patna,Keyboard,Accessories,4,1700,6800,Cash
+2044,Priya Iyer,Bangalore,Laptop,Electronics,1,81000,81000,Debit Card
+2045,Rohan Das,Kolkata,Monitor,Electronics,1,16000,16000,Credit Card
+2046,Sneha Kapoor,Delhi,Earbuds,Accessories,3,3200,9600,UPI
+2047,Varsha Nair,Kochi,AC,Home Appliances,1,45000,45000,Cash
+2048,Harshit Jain,Jaipur,Tablet,Electronics,1,31000,31000,Debit Card
+2049,Kriti Mehra,Indore,Smartphone,Electronics,1,25000,25000,Credit Card
+2050,Arnav Patel,Ahmedabad,Power Bank,Accessories,6,1400,8400,UPI
+2051,Tanya Roy,Kolkata,Laptop,Electronics,1,73000,73000,Debit Card
+2052,Mayank Sharma,Delhi,TV,Electronics,1,60000,60000,Cash
+2053,Pallavi Joshi,Nashik,Mouse Pad,Accessories,5,650,3250,UPI
+2054,Krishna Rao,Chennai,Camera,Electronics,1,53000,53000,Credit Card
+2055,Shruti Nair,Kochi,Air Cooler,Home Appliances,1,14000,14000,Debit Card
+2056,Ankit Verma,Lucknow,Speaker,Accessories,2,4800,9600,Cash
+2057,Ira Kapoor,Mumbai,Smartwatch,Wearables,1,12000,12000,UPI
+2058,Mohit Yadav,Indore,Monitor,Electronics,2,17000,34000,Credit Card
+2059,Saloni Gupta,Gurgaon,Keyboard,Accessories,3,2100,6300,Debit Card
+2060,Rajat Mishra,Varanasi,Microwave,Home Appliances,1,10500,10500,Cash
+2061,Ayesha Khan,Bhopal,Laptop,Electronics,1,85000,85000,UPI
+2062,Kunal Shah,Surat,Tablet,Electronics,1,32000,32000,Credit Card
+2063,Riya Mehta,Ahmedabad,Earbuds,Accessories,4,2800,11200,Debit Card
+2064,Sameer Jain,Noida,TV,Electronics,1,58000,58000,Cash
+2065,Nikita Sharma,Delhi,Refrigerator,Home Appliances,1,65000,65000,UPI
+2066,Yuvraj Singh,Chandigarh,Mouse,Accessories,5,1000,5000,Credit Card
+2067,Palak Verma,Pune,Smartphone,Electronics,2,26000,52000,Debit Card
+2068,Dhruv Rao,Chennai,Camera,Electronics,1,57000,57000,Cash
+2069,Reema Patel,Mumbai,Air Purifier,Home Appliances,1,16500,16500,UPI
+2070,Vedant Kapoor,Delhi,Laptop,Electronics,2,64000,128000,Credit Card
+2071,Sahil Nair,Kochi,Monitor,Electronics,1,17500,17500,Debit Card
+2072,Tina Roy,Kolkata,Speaker,Accessories,3,5200,15600,Cash
+2073,Rohan Mehta,Ahmedabad,Keyboard,Accessories,2,2400,4800,UPI
+2074,Anvi Sharma,Lucknow,Tablet,Electronics,1,35000,35000,Credit Card
+2075,Kabir Jain,Jaipur,Smartwatch,Wearables,2,9000,18000,Debit Card
+2076,Neha Kapoor,Delhi,Microwave,Home Appliances,1,11200,11200,Cash
+2077,Aditya Verma,Kanpur,Laptop,Electronics,1,79000,79000,UPI
+2078,Mehak Singh,Chandigarh,Earbuds,Accessories,5,2900,14500,Credit Card
+2079,Ritesh Nair,Kochi,AC,Home Appliances,1,47000,47000,Debit Card
+2080,Sana Iyer,Bangalore,Smartphone,Electronics,1,28000,28000,Cash
+2081,Arpit Sharma,Delhi,Monitor,Electronics,2,16500,33000,UPI
+2082,Rhea Kapoor,Mumbai,TV,Electronics,1,62000,62000,Credit Card
+2083,Harsh Verma,Patna,Mouse Pad,Accessories,4,750,3000,Debit Card
+2084,Divya Nair,Kochi,Camera,Electronics,1,60000,60000,Cash
+2085,Rajeev Patel,Ahmedabad,Refrigerator,Home Appliances,1,68000,68000,UPI
+2086,Komal Roy,Kolkata,Speaker,Accessories,2,5500,11000,Credit Card
+2087,Ayush Gupta,Gurgaon,Keyboard,Accessories,3,2200,6600,Debit Card
+2088,Trisha Singh,Delhi,Smartwatch,Wearables,1,12500,12500,Cash
+2089,Manav Jain,Jaipur,Laptop,Electronics,1,90000,90000,UPI
+2090,Shivani Mehta,Mumbai,Tablet,Electronics,2,34000,68000,Credit Card
+2091,Kartik Rao,Chennai,Earbuds,Accessories,4,3500,14000,Debit Card
+2092,Niharika Sharma,Pune,Air Cooler,Home Appliances,2,14500,29000,Cash
+2093,Parth Verma,Lucknow,Monitor,Electronics,1,19000,19000,UPI
+2094,Aditi Kapoor,Delhi,TV,Electronics,1,70000,70000,Credit Card
+2095,Viraj Nair,Kochi,Power Bank,Accessories,6,1600,9600,Debit Card
+2096,Sonal Patel,Ahmedabad,Microwave,Home Appliances,1,12000,12000,Cash
+2097,Rahul Roy,Kolkata,Laptop,Electronics,1,87000,87000,UPI
+2098,Priyansh Gupta,Gurgaon,Camera,Electronics,1,64000,64000,Credit Card
+2099,Khushi Jain,Jaipur,Speaker,Accessories,3,6000,18000,Debit Card
+2100,Aniket Sharma,Delhi,Tablet,Electronics,1,36000,36000,Cash
+2101,Riya Kapoor,Mumbai,Smartphone,Electronics,2,29000,58000,UPI
+2102,Devansh Verma,Kanpur,Mouse,Accessories,5,1100,5500,Credit Card
+2103,Shreya Nair,Kochi,TV,Electronics,1,75000,75000,Debit Card
+2104,Aman Patel,Ahmedabad,Refrigerator,Home Appliances,1,72000,72000,Cash
+2105,Tanisha Roy,Kolkata,Keyboard,Accessories,4,2500,10000,UPI
+2106,Karan Gupta,Gurgaon,Smartwatch,Wearables,2,9800,19600,Credit Card
+2107,Neelam Sharma,Delhi,Monitor,Electronics,1,20000,20000,Debit Card
+2108,Siddharth Jain,Jaipur,Laptop,Electronics,1,95000,95000,Cash
+2109,Pooja Mehta,Mumbai,Earbuds,Accessories,3,3800,11400,UPI
+2110,Arnav Verma,Lucknow,Camera,Electronics,1,67000,67000,Credit Card
+2111,Ishaan Nair,Kochi,AC,Home Appliances,1,52000,52000,Debit Card
+2112,Ritika Sharma,Delhi,Speaker,Accessories,2,6500,13000,Cash
+2113,Vihaan Patel,Ahmedabad,Tablet,Electronics,2,37000,74000,UPI
+2114,Anushka Roy,Kolkata,Smartphone,Electronics,1,31000,31000,Credit Card
+2115,Pranav Gupta,Gurgaon,Power Bank,Accessories,5,1700,8500,Debit Card
+2116,Simran Kapoor,Mumbai,Monitor,Electronics,1,21000,21000,Cash
+2117,Rudra Jain,Jaipur,TV,Electronics,1,78000,78000,UPI
+2118,Sanya Verma,Delhi,Microwave,Home Appliances,2,12500,25000,Credit Card
+2119,Omkar Nair,Kochi,Keyboard,Accessories,3,2600,7800,Debit Card
+2120,Aarohi Sharma,Chandigarh,Laptop,Electronics,1,99000,99000,Cash
+2121,Tejas Patel,Ahmedabad,Speaker,Accessories,2,7000,14000,UPI
+2122,Diya Roy,Kolkata,Camera,Electronics,1,71000,71000,Credit Card
+2123,Yash Gupta,Gurgaon,Tablet,Electronics,1,39000,39000,Debit Card
+2124,Kriti Jain,Jaipur,Earbuds,Accessories,5,4000,20000,Cash
+2125,Aditya Kapoor,Delhi,Smartwatch,Wearables,1,13500,13500,UPI
+2126,Mehul Sharma,Mumbai,Laptop,Electronics,2,88000,176000,Credit Card
+2127,Rhea Patel,Ahmedabad,Monitor,Electronics,1,22000,22000,Debit Card
+2128,Samar Roy,Kolkata,Refrigerator,Home Appliances,1,76000,76000,Cash
+2129,Anaya Gupta,Gurgaon,Mouse,Accessories,6,1200,7200,UPI
+2130,Harshit Jain,Jaipur,TV,Electronics,1,82000,82000,Credit Card
+2131,Priya Verma,Delhi,Tablet,Electronics,2,41000,82000,Debit Card
+2132,Manan Kapoor,Mumbai,Speaker,Accessories,3,7200,21600,Cash
+2133,Tanya Nair,Kochi,Microwave,Home Appliances,1,13500,13500,UPI
+2134,Raj Patel,Ahmedabad,Camera,Electronics,1,74000,74000,Credit Card
+2135,Anika Roy,Kolkata,Keyboard,Accessories,4,2800,11200,Debit Card
+2136,Kabir Gupta,Gurgaon,Laptop,Electronics,1,102000,102000,Cash
+2137,Shruti Jain,Jaipur,Smartphone,Electronics,2,33000,66000,UPI
+2138,Ayaan Sharma,Delhi,Monitor,Electronics,1,23000,23000,Credit Card
+2139,Neha Kapoor,Mumbai,Air Cooler,Home Appliances,2,15500,31000,Debit Card
+2140,Ved Roy,Kolkata,Power Bank,Accessories,5,1800,9000,Cash
+2141,Krish Patel,Ahmedabad,Tablet,Electronics,1,42000,42000,UPI
+2142,Palak Gupta,Gurgaon,TV,Electronics,1,86000,86000,Credit Card
+2143,Reyansh Jain,Jaipur,Earbuds,Accessories,4,4200,16800,Debit Card
+2144,Aisha Sharma,Delhi,Speaker,Accessories,2,7500,15000,Cash
+2145,Varun Kapoor,Mumbai,Laptop,Electronics,1,108000,108000,UPI
+2146,Sneha Nair,Kochi,Camera,Electronics,1,78000,78000,Credit Card
+2147,Arpit Roy,Kolkata,Monitor,Electronics,2,24000,48000,Debit Card
+2148,Kiara Patel,Ahmedabad,Microwave,Home Appliances,1,14500,14500,Cash
+2149,Raghav Gupta,Gurgaon,Keyboard,Accessories,5,3000,15000,UPI
+2150,Myra Jain,Jaipur,Smartwatch,Wearables,2,14500,29000,Credit Card

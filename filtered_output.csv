@@ -1,0 +1,74 @@
+Order_ID,Customer_Name,City,Product,Category,Quantity,Price_Per_Unit,Total_Sales,Payment_Method
+2001,Aarav Mehta,Mumbai,Laptop,Electronics,1,65000,65000,UPI
+2002,Siya Patel,Ahmedabad,Smartphone,Electronics,2,21000,42000,Credit Card
+2004,Ananya Iyer,Bangalore,Tablet,Electronics,1,28000,28000,Debit Card
+2006,Kavya Joshi,Hyderabad,Monitor,Electronics,1,14000,14000,Credit Card
+2008,Simran Kaur,Chandigarh,Printer,Electronics,1,11000,11000,Debit Card
+2009,Aditya Singh,Lucknow,Laptop,Electronics,1,72000,72000,UPI
+2011,Vikram Rao,Chennai,Camera,Electronics,1,50000,50000,Cash
+2018,Ishita Roy,Kolkata,Smartphone,Electronics,1,24000,24000,Credit Card
+2019,Raj Malhotra,Noida,Laptop,Electronics,2,61000,122000,Debit Card
+2021,Nidhi Agarwal,Kanpur,Tablet,Electronics,1,30000,30000,UPI
+2022,Varun Shetty,Mangalore,Router,Electronics,2,3500,7000,Credit Card
+2024,Yash Thakur,Bhopal,TV,Electronics,1,52000,52000,UPI
+2028,Manish Gupta,Gurgaon,Laptop,Electronics,1,76000,76000,Debit Card
+2030,Ritesh Pawar,Navi Mumbai,Monitor,Electronics,1,18000,18000,Credit Card
+2031,Neel Shah,Surat,Camera,Electronics,1,47000,47000,UPI
+2032,Riya Verma,Delhi,Smartphone,Electronics,2,23000,46000,Debit Card
+2033,Akash Jain,Jaipur,Router,Electronics,1,4000,4000,Cash
+2034,Priyanshi Rao,Chennai,TV,Electronics,1,56000,56000,Credit Card
+2037,Karan Patel,Ahmedabad,Laptop,Electronics,1,69000,69000,Credit Card
+2038,Ritika Sharma,Noida,Tablet,Electronics,2,26000,52000,UPI
+2044,Priya Iyer,Bangalore,Laptop,Electronics,1,81000,81000,Debit Card
+2045,Rohan Das,Kolkata,Monitor,Electronics,1,16000,16000,Credit Card
+2048,Harshit Jain,Jaipur,Tablet,Electronics,1,31000,31000,Debit Card
+2049,Kriti Mehra,Indore,Smartphone,Electronics,1,25000,25000,Credit Card
+2051,Tanya Roy,Kolkata,Laptop,Electronics,1,73000,73000,Debit Card
+2052,Mayank Sharma,Delhi,TV,Electronics,1,60000,60000,Cash
+2054,Krishna Rao,Chennai,Camera,Electronics,1,53000,53000,Credit Card
+2058,Mohit Yadav,Indore,Monitor,Electronics,2,17000,34000,Credit Card
+2061,Ayesha Khan,Bhopal,Laptop,Electronics,1,85000,85000,UPI
+2062,Kunal Shah,Surat,Tablet,Electronics,1,32000,32000,Credit Card
+2064,Sameer Jain,Noida,TV,Electronics,1,58000,58000,Cash
+2067,Palak Verma,Pune,Smartphone,Electronics,2,26000,52000,Debit Card
+2068,Dhruv Rao,Chennai,Camera,Electronics,1,57000,57000,Cash
+2070,Vedant Kapoor,Delhi,Laptop,Electronics,2,64000,128000,Credit Card
+2071,Sahil Nair,Kochi,Monitor,Electronics,1,17500,17500,Debit Card
+2074,Anvi Sharma,Lucknow,Tablet,Electronics,1,35000,35000,Credit Card
+2077,Aditya Verma,Kanpur,Laptop,Electronics,1,79000,79000,UPI
+2080,Sana Iyer,Bangalore,Smartphone,Electronics,1,28000,28000,Cash
+2081,Arpit Sharma,Delhi,Monitor,Electronics,2,16500,33000,UPI
+2082,Rhea Kapoor,Mumbai,TV,Electronics,1,62000,62000,Credit Card
+2084,Divya Nair,Kochi,Camera,Electronics,1,60000,60000,Cash
+2089,Manav Jain,Jaipur,Laptop,Electronics,1,90000,90000,UPI
+2090,Shivani Mehta,Mumbai,Tablet,Electronics,2,34000,68000,Credit Card
+2093,Parth Verma,Lucknow,Monitor,Electronics,1,19000,19000,UPI
+2094,Aditi Kapoor,Delhi,TV,Electronics,1,70000,70000,Credit Card
+2097,Rahul Roy,Kolkata,Laptop,Electronics,1,87000,87000,UPI
+2098,Priyansh Gupta,Gurgaon,Camera,Electronics,1,64000,64000,Credit Card
+2100,Aniket Sharma,Delhi,Tablet,Electronics,1,36000,36000,Cash
+2101,Riya Kapoor,Mumbai,Smartphone,Electronics,2,29000,58000,UPI
+2103,Shreya Nair,Kochi,TV,Electronics,1,75000,75000,Debit Card
+2107,Neelam Sharma,Delhi,Monitor,Electronics,1,20000,20000,Debit Card
+2108,Siddharth Jain,Jaipur,Laptop,Electronics,1,95000,95000,Cash
+2110,Arnav Verma,Lucknow,Camera,Electronics,1,67000,67000,Credit Card
+2113,Vihaan Patel,Ahmedabad,Tablet,Electronics,2,37000,74000,UPI
+2114,Anushka Roy,Kolkata,Smartphone,Electronics,1,31000,31000,Credit Card
+2116,Simran Kapoor,Mumbai,Monitor,Electronics,1,21000,21000,Cash
+2117,Rudra Jain,Jaipur,TV,Electronics,1,78000,78000,UPI
+2120,Aarohi Sharma,Chandigarh,Laptop,Electronics,1,99000,99000,Cash
+2122,Diya Roy,Kolkata,Camera,Electronics,1,71000,71000,Credit Card
+2123,Yash Gupta,Gurgaon,Tablet,Electronics,1,39000,39000,Debit Card
+2126,Mehul Sharma,Mumbai,Laptop,Electronics,2,88000,176000,Credit Card
+2127,Rhea Patel,Ahmedabad,Monitor,Electronics,1,22000,22000,Debit Card
+2130,Harshit Jain,Jaipur,TV,Electronics,1,82000,82000,Credit Card
+2131,Priya Verma,Delhi,Tablet,Electronics,2,41000,82000,Debit Card
+2134,Raj Patel,Ahmedabad,Camera,Electronics,1,74000,74000,Credit Card
+2136,Kabir Gupta,Gurgaon,Laptop,Electronics,1,102000,102000,Cash
+2137,Shruti Jain,Jaipur,Smartphone,Electronics,2,33000,66000,UPI
+2138,Ayaan Sharma,Delhi,Monitor,Electronics,1,23000,23000,Credit Card
+2141,Krish Patel,Ahmedabad,Tablet,Electronics,1,42000,42000,UPI
+2142,Palak Gupta,Gurgaon,TV,Electronics,1,86000,86000,Credit Card
+2145,Varun Kapoor,Mumbai,Laptop,Electronics,1,108000,108000,UPI
+2146,Sneha Nair,Kochi,Camera,Electronics,1,78000,78000,Credit Card
+2147,Arpit Roy,Kolkata,Monitor,Electronics,2,24000,48000,Debit Card
